@@ -1,0 +1,55 @@
+{
+  "total_revenue": 2809801.93,
+  "total_orders": 14945,
+  "average_order_value": 188.0094968216795,
+  "best_category": {
+    "name": "Home & Kitchen",
+    "revenue": 1094330.94
+  },
+  "worst_category": {
+    "name": "Books",
+    "revenue": 112927.95999999999
+  },
+  "best_region": {
+    "name": "North",
+    "revenue": 754938.23
+  },
+  "worst_region": {
+    "name": "Central",
+    "revenue": 335169.53
+  },
+  "highest_revenue_products": [
+    {
+      "name": "Robot Vacuum",
+      "revenue": 400217.88
+    },
+    {
+      "name": "4K Action Camera",
+      "revenue": 306111.86
+    },
+    {
+      "name": "Espresso Maker",
+      "revenue": 258306.9
+    },
+    {
+      "name": "Cookware Set",
+      "revenue": 214929.14
+    },
+    {
+      "name": "Noise Cancelling Headphones",
+      "revenue": 199502.94
+    }
+  ],
+  "customer_behavior_observations": [
+    "Returning customers generated the highest revenue at Rs 1,299,784.34.",
+    "Premium customers had the strongest average order value at Rs 194.27.",
+    "Credit Card was the most used payment method, representing 31.4% of transactions."
+  ],
+  "recommendations": [
+    "Prioritize inventory and campaigns for Home & Kitchen, the strongest revenue category.",
+    "Investigate merchandising, pricing, or placement issues in Books, the lowest revenue category.",
+    "Use North as a benchmark market and replicate its channel mix in lower-performing regions.",
+    "Create retention campaigns for returning and premium customers, since they show stronger revenue concentration.",
+    "Promote high-revenue products through bundles and cross-sell offers to lift average order value."
+  ]
+}
